@@ -11,9 +11,7 @@ const PORT = process.env.PORT || 3000;
 const MONGO_URI = "mongodb+srv://itaka_user:itaka_pass@cluster0.mongodb.net/itaka?retryWrites=true&w=majority"; 
 const MP_ACCESS_TOKEN = "APP_USR-1559966608042856-112420-16047013b33e0548cc0e5cbe1689801a-3874970036";
 
-mongoose.connect(MONGO_URI)
-  .then(() => console.log("✅ Banco de Dados Conectado!"))
-  .catch(err => console.log("❌ Erro ao conectar no Banco: ", err));
+mongodb+srv://goncalvesmaycon74_db_user:rubaxeqwogf3cl@cluster0.lqcwqfa.mongodb.net/itaka?retryWrites=true&w=majority
 
 const UserSchema = new mongoose.Schema({
   userId: { type: String, required: true, unique: true },
