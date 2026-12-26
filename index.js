@@ -8,10 +8,10 @@ app.use(express.json());
 app.use(cors());
 
 const PORT = process.env.PORT || 3000;
-const MONGO_URI = "mongodb+srv://itaka_user:itaka_pass@cluster0.mongodb.net/itaka?retryWrites=true&w=majority"; 
-const MP_ACCESS_TOKEN = "APP_USR-1559966608042856-112420-16047013b33e0548cc0e5cbe1689801a-3874970036";
-
-mongodb+srv://goncalvesmaycon74_db_user:rubaxeqwogf3cl@cluster0.lqcwqfa.mongodb.net/itaka?retryWrites=true&w=majority
+const MONGO_URI = "mongodb+srv://goncalvesmaycon74_db_user:rubaxeq
+wogf3cl@cluster0.lqcwqfa.mongodb.net/itaka?retryWrites=true&w=majority ";
+const MP_ACCESS_TOKEN = "APP_USR-1559966608042856-112420-1604703b3
+3e0548cc0e5cbe1689801a-3874970036";
 
 const UserSchema = new mongoose.Schema({
   userId: { type: String, required: true, unique: true },
